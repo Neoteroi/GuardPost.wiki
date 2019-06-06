@@ -1,7 +1,7 @@
-[Synchronous authentication](https://github.com/RobertoPrevato/GuardPost/wiki/Examples#synchronous-authentication)
-[Synchronous authorization](https://github.com/RobertoPrevato/GuardPost/wiki/Examples#synchronous-authorization)
-[Asynchronous authentication](https://github.com/RobertoPrevato/GuardPost/wiki/Examples#asynchronous-authentication)
-[Asynchronous authorization](https://github.com/RobertoPrevato/GuardPost/wiki/Examples#asynchronous-authorization)
+* [Synchronous authentication](https://github.com/RobertoPrevato/GuardPost/wiki/Examples#synchronous-authentication)
+* [Synchronous authorization](https://github.com/RobertoPrevato/GuardPost/wiki/Examples#synchronous-authorization)
+* [Asynchronous authentication](https://github.com/RobertoPrevato/GuardPost/wiki/Examples#asynchronous-authentication)
+* [Asynchronous authorization](https://github.com/RobertoPrevato/GuardPost/wiki/Examples#asynchronous-authorization)
 
 # Synchronous authentication
 
