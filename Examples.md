@@ -21,8 +21,6 @@ class CookieAuthenticationHandler(AuthenticationHandler):
         self.cookie_name = cookie_name
 
     def authenticate(self, context: HttpRequest) -> Optional[Identity]:
-        # for example, the user might be obtained reading a local certificate, or a property of the context
-
         cookie_value = context.cookies.get(self.cookie_name)
 
         if not cookie_value:
